@@ -1,0 +1,2 @@
+# VedaEntireRepo
+pratice
